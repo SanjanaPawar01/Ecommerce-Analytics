@@ -2,9 +2,9 @@
 
 ## 📌 Project Overview
 
-This project focuses on analyzing e-commerce sales transactions to identify sales trends, customer purchasing behavior, product performance, and revenue insights.
+An end-to-end data analytics project focused on analyzing e-commerce transactions to identify revenue opportunities, customer purchasing behavior, product performance, and sales trends.
 
-The project uses Python, SQL, and Power BI to perform data cleaning, exploratory data analysis, business analysis, and interactive dashboard development.
+This project uses Python, SQL, and Power BI for data cleaning, exploratory data analysis, business analysis, and interactive dashboard development.
 
 ## 🎯 Project Objectives
 
@@ -13,105 +13,82 @@ The project uses Python, SQL, and Power BI to perform data cleaning, exploratory
 - Understand customer purchasing behavior.
 - Analyze country-wise sales performance.
 - Track monthly revenue trends.
-- Identify repeat customers and cancellation patterns.
-- Develop an interactive Power BI dashboard.
+- Identify repeat customers and cancelled orders.
+- Build an interactive Power BI dashboard.
 
 ## 🛠️ Tools & Technologies
 
 - **Python:** Pandas, NumPy, Matplotlib, Seaborn
 - **SQL:** MySQL
-- **Power BI:** Data visualization and interactive dashboards
+- **Power BI:** Interactive dashboards and data visualization
 - **Jupyter Notebook:** Exploratory Data Analysis
-- **GitHub:** Project documentation and version control
-
-## 📂 Project Structure
-
-```text
-Ecommerce-Analytics/
-│
-├── Dashboard/
-│   ├── Ecommerce_Sales_Dashboard.pbix
-│   └── dashboard.PNG
-│
-├── Dataset/
-│   ├── Online_Retail.csv
-│   ├── cleaned_sales.csv
-│   └── cleaned_transactions.csv
-│
-├── Python/
-│   ├── data_cleaning.py
-│   └── eda_analysis.ipynb
-│
-├── SQL/
-│   └── analysis_queries.sql
-│
-└── README.md
-```
+- **GitHub:** Version control and documentation
 
 ## 📊 Dataset Information
 
-The project uses the Online Retail dataset containing 541,909 transaction records and 8 columns.
+- **Dataset:** UCI Online Retail Dataset
+- **Records:** 541,909 transactions
+- **Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail)
 
-**Key Features:**
-- InvoiceNo
-- StockCode
-- Description
-- Quantity
-- InvoiceDate
-- UnitPrice
-- CustomerID
-- Country
-
-The dataset contains information about customer transactions, products, prices, quantities, and geographical sales.
+Key features include InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, and Country.
 
 ## 🧹 Data Cleaning & Preprocessing
 
 Performed data cleaning using Python:
 
-- Handled missing CustomerID values.
+- Handled missing customer IDs.
 - Removed duplicate records.
-- Converted InvoiceDate into datetime format.
+- Converted invoice dates into datetime format.
 - Identified cancelled transactions.
-- Removed cancelled and invalid sales transactions from the sales dataset.
-- Created a Revenue column using Quantity × UnitPrice.
-- Created Year, Month, MonthName, Quarter, and YearMonth columns.
-- Exported cleaned datasets for further analysis.
+- Removed invalid sales transactions.
+- Created Revenue using Quantity × UnitPrice.
+- Prepared cleaned datasets for analysis.
 
-## 🐍 Exploratory Data Analysis (EDA)
+## 🐍 Exploratory Data Analysis
 
-Performed exploratory data analysis using Python to understand:
+Used Python to explore:
 
 - Total revenue.
-- Top 10 and lowest-performing products.
+- Top-performing products.
 - Top customers by purchase value.
-- Country-wise sales performance.
+- Country-wise sales.
 - Monthly revenue trends.
 - Average Order Value (AOV).
-- Repeat customer analysis.
-- Order cancellation analysis.
-- Products with declining sales.
+- Repeat customer behavior.
+- Order cancellation patterns.
 
 ## 🗄️ SQL Analysis
 
-Used SQL queries to analyze:
+Used MySQL to analyze:
 
 - Total revenue.
 - Top and lowest-performing products.
-- Top customers.
+- Top 10 customers.
 - Country-wise revenue.
 - Monthly sales trends.
 - Average Order Value.
 - Repeat customers.
-- Product revenue contribution.
-- Customer purchase frequency.
+- Product performance.
 
 ## 📈 Power BI Dashboard
 
-Developed an interactive Power BI dashboard to visualize business performance and sales insights.
+Developed an interactive Power BI dashboard to monitor sales performance, revenue trends, customer insights, and product performance.
 
-**Dashboard Preview**
+### Dashboard Preview
 
-![E-Commerce Sales Dashboard](Dashboard/dashboard.PNG)
+![E-Commerce Sales Dashboard](dashboard.PNG)
+
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| `Ecommerce_Sales_Dashboard.pbix` | Power BI dashboard |
+| `eda_analysis.ipynb` | Exploratory data analysis |
+| `data_cleaning.py` | Python data cleaning |
+| `analysis_queries.sql` | SQL business analysis |
+| `cleaned_sales.csv` | Cleaned sales dataset |
+| `online+retail.zip` | Original dataset archive |
+| `dashboard.PNG` | Dashboard screenshot |
 
 ## 💡 Key Skills Demonstrated
 
@@ -129,8 +106,8 @@ Developed an interactive Power BI dashboard to visualize business performance an
 
 Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
-🔗 GitHub: https://github.com/SanjanaPawar01
+- GitHub: [SanjanaPawar01](https://github.com/SanjanaPawar01)
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
+⭐ If you find this project useful, feel free to star the repository!
